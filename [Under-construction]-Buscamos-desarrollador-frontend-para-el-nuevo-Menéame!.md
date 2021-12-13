@@ -21,6 +21,7 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 
 # Qué buscamos
+
 ## Imprescindible
 
 * Experiencia extensa y demostrable en PHP + JS
