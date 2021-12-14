@@ -1,6 +1,6 @@
 # Qué buscamos
 
-Buscamos a un desarrollador capaz de construir un producto con millones de visitas al mes, y que aspira a crecer mucho más.
+Menéame quiere acelerar su transición a un nuevo diseño y a nuevas funcionalidades, para lo cual necesitamos a un desarrollador frontend que venga cargado de motivación y que se vea capaz de construir un producto con millones de visitas al mes, y que aspira a crecer mucho más.
 
 
 Queremos perfiles con interés en el desarrollo web bajo el patrón MVC y con las tecnologías HTML5+CSS+JS, capaz de entender la plataforma actual y tomar decisiones sobre qué tecnologías adoptar en todos los proyectos nuevos que se irán creando: APIs para medios de comunicación, app móvil, modificaciones del algoritmo de Menéame, mejorar el sistema de subs…
@@ -11,9 +11,9 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 # Qué ofrecemos
 
-* Carrera profesional: estamos abiertos a distintos perfiles, desde un recién titulado hasta alguien con más experiencia, pero sobre todo a una persona con ganas de dar un enfocar su carrera laboral hacia el desarrollo web sin perder de vista la comunidad, el producto y todo lo que hay detrás de Menéame.
+* Carrera profesional: estamos abiertos a distintos perfiles, desde una persona de frontend con unos pocos años de bagaje hasta alguien con más experiencia, pero sobre todo a una persona con ganas de dar un enfocar su carrera laboral hacia el desarrollo web sin perder de vista la comunidad, el producto y todo lo que hay detrás de Menéame.
 
-* Flexibilidad de horarios, días libres y teletrabajo.
+* Flexibilidad de horarios, días libres y teletrabajo. Nos gusta el modelo híbrido, que combina de forma flexible trabajo presencial con teletrabajo.
 
 * Trabajar en una empresa con muy buen ambiente.
 
@@ -24,21 +24,21 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 ## Imprescindible
 
-* Experiencia extensa y demostrable en PHP + JS
-* MySQL
-* Cuidadoso en el código, búsqueda de eficiencia y elegancia
-* Experiencia desarrollando API’s: versionado, consistencia
-* Conocimientos de git, todo el código de Menéame está versionado en Github
+* Experiencia extensa y demostrable en PHP + JS + CSS3
+* Conocimientos de bases de datos relacionados, en especial MySQL
+* Cuidadoso en el código, con la cabeza puesta siempre en la eficiencia y la elegancia
+* Experiencia desarrollando con API’s: versionado, consistencia, etc
+* Conocimientos de git: todo el código de Menéame está versionado en Github
 
 
 ## Deseable
 
-* Algo de experiencia y cuidadoso en frontend: javascript, css, html
+* Conocimiento de backend y desarrollo de APIs
+* Experiencia en equipos de desarrollo de proyectos con alto tráfico
+* Experiencia con algún framework tipo rails/django/symfony
 * Conocimiento de sistema de plantillas que utiliza Menéame Haanga, o algún sistema similar como twig
 * Conocimiento del código de Menéame y de su funcionamiento en general
 * Ganas de aprender administración de sistemas
-* Experiencia con algún framework tipo rails/django/symfony
-* Experiencia en equipos de desarrollo de proyectos con alto tráfico
 * Residencia en Santiago de Compostela o cerca (Valoramos la opción de 100% remoto, aunque sería bueno que te acercaras de vez en cuando por nuestra oficina)
 
 
@@ -62,6 +62,10 @@ Algunos datos:
 ***
 
 **¿Eres tú? Mándanos un correo a contacto+rrhh@meneame.net**
+
+
+***
+
 
 # No te olvides de incluir
 
