@@ -42,13 +42,13 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 
 
-# La tecnología detrás de Menéame
+# Cómo lo harás
 
-Actualmente la plataforma de Menéame está montada en diversos servicios de Amazon Web Services (EC2, RDS, …) con un sistema de autoescalado para levantar o apagar instancias dependiendo de la carga de los servidores. El código está en PHP y la base de datos en MySQL y el servidor web es Nginx.
+Primero, con mucho buen rollo. En un ambiente en el que podrás tomar responsabilidades y aprender enfrentándote a retos técnicos “con alma”. Podrás convertir los retos de alto nivel en soluciones concretas e implementarlas. Por ejemplo, quieren modificar el algoritmo de la portada para que sea más representativo del total de votos pero sin que se cuelen fake news.
 
-Para el frontend en la nueva versión no estamos utilizando ningún framework ya que lo hemos implementando totalmente a medida utilizando JS nativo.
+Para conocer a nivel técnico la plataforma, está montada en diversos servicios de Amazon Web Services (EC2, RDS, ...). Tiene un sistema de autoescalado para levantar o apagar instancias dependiendo de la carga de los servidores, todas esas visitas dan mucho trabajo. El código está en PHP, la base de datos en MySQL y el servidor web es Nginx. Para el frontend en la nueva versión no estamos utilizando ningún framework ya que lo hemos implementando totalmente a medida utilizando JS nativo.
 
-Algunos datos:
+**Algunos datos e ideas para conocer la magnitud del proyecto:**
 
 * La base de datos de Menéame actualmente ocupa unos 32 GB
 * Durante el 2021 ha recibido 21M de usuarios y 272M de páginas vistas (unos 22,67M / mes)
