@@ -24,19 +24,18 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 ## Imprescindible
 
-* Experiencia extensa y demostrable en PHP + JS + CSS3
+* Experiencia extensa y demostrable en JS + CSS3
 * Conocimientos de bases de datos relacionados, en especial MySQL
-* Cuidadoso en el código, con la cabeza puesta siempre en la eficiencia y la elegancia
-* Experiencia desarrollando con API’s: versionado, consistencia, etc
+* Cuidadoso en el código (Clean Code), con la cabeza puesta siempre en la eficiencia, la elegancia y la organización
 * Conocimientos de git: todo el código de Menéame está versionado en Github
 
 
 ## Deseable
 
 * Conocimiento de backend y desarrollo de APIs
+* Experiencia en desarrollos con lenguaje PHP o frameworks PHP como symfony o laravel.
+* Experiencia con algún framework (React, Angular, nextJs, ...)
 * Experiencia en equipos de desarrollo de proyectos con alto tráfico
-* Experiencia con algún framework tipo rails/django/symfony
-* Conocimiento de sistema de plantillas que utiliza Menéame Haanga, o algún sistema similar como twig
 * Conocimiento del código de Menéame y de su funcionamiento en general
 * Ganas de aprender administración de sistemas
 * Residencia en Santiago de Compostela o cerca (Valoramos la opción de 100% remoto, aunque sería bueno que te acercaras de vez en cuando por nuestra oficina)
@@ -47,11 +46,13 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 Actualmente la plataforma de Menéame está montada en diversos servicios de Amazon Web Services (EC2, RDS, …) con un sistema de autoescalado para levantar o apagar instancias dependiendo de la carga de los servidores. El código está en PHP y la base de datos en MySQL y el servidor web es Nginx.
 
+Para el frontend en la nueva versión no estamos utilizando ningún framework ya que lo hemos implementando totalmente a medida utilizando JS nativo.
+
 Algunos datos:
 
-* La base de datos de Menéame actualmente ocupa unos 26 GB
-* Durante el 2018 ha recibido 15,3M de usuarios y 268M de páginas vistas (unos 22,33M / mes)
-* Durante el 2018 se han votado 7.1M de noticias
+* La base de datos de Menéame actualmente ocupa unos 32 GB
+* Durante el 2021 ha recibido 21M de usuarios y 272M de páginas vistas (unos 22,67M / mes)
+* Durante el 2018 se han votado 7.6M de noticias
 * Se usan dos bases de datos (un maestro y un esclavo). El esclavo lo usamos para hacer consultas pesadas como cálculos de karma, etc.
 * El crontab tiene sobre 35 tareas que habría que ordenar, revisar y optimizar.
 * Actualmente estamos extendiendo la API para dar soporte a la futura aplicación móvil.
