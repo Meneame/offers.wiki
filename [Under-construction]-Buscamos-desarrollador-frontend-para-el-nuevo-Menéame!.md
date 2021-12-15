@@ -59,6 +59,18 @@ Para conocer a nivel técnico la plataforma, está montada en diversos servicio
 * Parte del reto es separar la parte lógica de la web que está en el frontend y orientarlo a la API.
 * La gran mayoría del tráfico se concentra en la portada de la web. Creemos que los subs tienen un potencial muy grande y hay que incentivar el uso de éstos.
 
+# Con quién lo harás
+
+* [Daniel Seijo](https://www.linkedin.com/in/dseijo/) (CEO y responsable de producto). Fundador de varios proyectos online: Diariomotor, ¿Qué coche me compro?, Civeta Investment, The Fish ><///º> y Mapache Gurú. Responsable de Menéame desde 2016: un proyecto tan difícil como ambicioso, que pretende ser de uso masivo y don’t be evil a la vez.
+* [Marcos Martínez](https://www.linkedin.com/in/mmmuniz/) (Software Engineer). Es el alma detrás de las mejoras en Menéame, detrás del nuevo diseño y de que el software base funcione como un reloj. Será tu persona de referencia, con la que trabajarás día a día.
+* [Javier Serrano](https://www.linkedin.com/in/javier-serrano-fern%C3%A1ndez-588bb337/) (actual responsable técnico). Javier tiene amplia experiencia como fullstack developer pero también es la persona que lleva la infraestructura, te aportará mucho conocimiento.
+* [Patricia Tablado](https://www.linkedin.com/in/patriciatablado/). Es Patch, toda una experta en la comunidad de Menéame, en comunicación y moderación. Se conoce Menéame al dedillo.
+* [Óscar Miguel](https://www.linkedin.com/in/oscarmiguelbandin/). Fundador de proyectos como Diariomotor o ¿Qué coche me compro?, es el empujador de procesos detrás de Menéame.  
+* [Remo](https://www.linkedin.com/in/remodomingo/) (Responsable de comunidad). Fundador de iAsesoría, pero básicamente, el Señor Lobo. No podrás evitar que sea la persona de la que te acuerdes cuando tengas un problema en la vida que no sepas cómo resolver. En Menéame además de la parte legal se ocupa de establecer las reglas de participación online y de la interacción con la comunidad.
+* [Carlos Prieto](https://www.linkedin.com/in/carlosprietofdez/) (diseño). Carlos el director de The Fish Studio ><///º>, estudio de diseño en Nueva York.
+* Equipo de moderadores y comunidad. Hablarás habitualmente con los moderadores de la comunidad, y con la misma (siempre resistente al cambio, pero de la que se puede sacar feedback directo y relevante)
+
+
 
 ***
 
