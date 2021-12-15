@@ -1,4 +1,4 @@
-![](https://drive.google.com/open?id=19KFg8qfpEwAyY8t214Oq1e3Fr04ky1Z3&authuser=oscar%40diariomotor.com&usp=drive_fs)
+![](https://lh3.googleusercontent.com/ndhYGJxF0uQYW1qMWtGgOYDs8OABbtt79h3QqMX3b8ddT60CLDuzmyqzUrggauDkpEUgMHszjmIqjQfVl4vK=w3840-h1784-rw)
 
 # Qué buscamos
 
