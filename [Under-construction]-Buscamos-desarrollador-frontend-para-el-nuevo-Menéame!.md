@@ -42,7 +42,7 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 * Ganas de aprender administración de sistemas
 * Residencia en Santiago de Compostela o cerca (Valoramos la opción de 100% remoto, aunque sería bueno que te acercaras de vez en cuando por nuestra oficina)
 
-
+![](https://lh6.googleusercontent.com/UUWr_R6bNI4SAiTOdQ_HT2K8ujls5GucWBK65EmrQ9Q6poAbqyKgvu25yMTYDu06K-Eb8zWWHSn4-t_o73HJ=w3840-h1784-rw)
 
 # Cómo lo harás
 
