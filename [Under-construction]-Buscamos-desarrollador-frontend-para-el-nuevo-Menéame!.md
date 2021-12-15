@@ -1,3 +1,5 @@
+![](https://drive.google.com/open?id=19KFg8qfpEwAyY8t214Oq1e3Fr04ky1Z3&authuser=oscar%40diariomotor.com&usp=drive_fs)
+
 # Qué buscamos
 
 Menéame quiere acelerar su transición a un nuevo diseño y a nuevas funcionalidades, para lo cual necesitamos a un desarrollador frontend que venga cargado de motivación y que se vea capaz de construir un producto con millones de visitas al mes, y que aspira a crecer mucho más.
