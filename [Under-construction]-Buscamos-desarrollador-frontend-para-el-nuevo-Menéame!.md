@@ -52,7 +52,7 @@ Algunos datos:
 
 * La base de datos de Menéame actualmente ocupa unos 32 GB
 * Durante el 2021 ha recibido 21M de usuarios y 272M de páginas vistas (unos 22,67M / mes)
-* Durante el 2018 se han votado 7.6M de noticias
+* Durante el 2021 se han votado 7.6M de noticias
 * Se usan dos bases de datos (un maestro y un esclavo). El esclavo lo usamos para hacer consultas pesadas como cálculos de karma, etc.
 * El crontab tiene sobre 35 tareas que habría que ordenar, revisar y optimizar.
 * Actualmente estamos extendiendo la API para dar soporte a la futura aplicación móvil.
