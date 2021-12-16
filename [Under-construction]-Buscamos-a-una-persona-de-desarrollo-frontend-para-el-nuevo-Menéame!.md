@@ -2,10 +2,9 @@
 
 # Qué buscamos
 
-Menéame quiere acelerar su transición a un nuevo diseño y a nuevas funcionalidades, para lo cual necesitamos a un desarrollador frontend que venga cargado de motivación y que se vea capaz de construir un producto con millones de visitas al mes, y que aspira a crecer mucho más.
+Menéame quiere acelerar su transición a un nuevo diseño y a nuevas funcionalidades, para lo cual necesitamos a una persona de desarrollo frontend que venga con mucha motivación y que se vea capaz de construir un producto con millones de visitas al mes, el cual aspira a crecer mucho más.
 
-
-Queremos perfiles con interés en el desarrollo web bajo el patrón MVC y con las tecnologías HTML5+CSS+JS, capaz de entender la plataforma actual y tomar decisiones sobre qué tecnologías adoptar en todos los proyectos nuevos que se irán creando: APIs para medios de comunicación, app móvil, modificaciones del algoritmo de Menéame, mejorar el sistema de subs…
+Esta oferta es para ti si tienes interés en desarrollar un nuevo frontend con las últimas tecnologías, si eres capaz de entender la plataforma actual y de tomar decisiones sobre qué tecnologías adoptar en todos los proyectos nuevos que se irán creando: APIs para medios de comunicación, app móvil, modificaciones del algoritmo de Menéame, mejorar el sistema de comunidades, personalización de contenidos, etc.
 
 
 También nos interesa que nuestro equipo sea el embajador de Menéame a través de la tecnología, acudiendo a congresos y eventos técnicos para poder explicar qué puede hacer Menéame de cara a los medios de comunicación y a los propios usuarios.
@@ -13,11 +12,11 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 # Qué ofrecemos
 
-* Carrera profesional: estamos abiertos a distintos perfiles, desde una persona de frontend con unos pocos años de bagaje hasta alguien con más experiencia, pero sobre todo a una persona con ganas de dar un enfocar su carrera laboral hacia el desarrollo web sin perder de vista la comunidad, el producto y todo lo que hay detrás de Menéame.
+* Carrera profesional: estamos abiertos a distintos perfiles, desde una persona de frontend que ya se haya enfrentado a ciertos retos hasta alguien con más experiencia. Es importante que esa persona quiera enfocar su carrera laboral hacia el desarrollo web, sin perder de vista la comunidad, el producto y todo lo que hay detrás de Menéame.
 
-* Flexibilidad de horarios, días libres y teletrabajo. Nos gusta el modelo híbrido, que combina de forma flexible trabajo presencial con teletrabajo.
+* Flexibilidad de horarios, días libres y teletrabajo. Nos gusta el modelo híbrido, que combina de forma flexible trabajo presencial con teletrabajo, pero no es excluyente.
 
-* Trabajar en una empresa con muy buen ambiente.
+* Tu opinión siempre será tenida en cuenta dentro del equipo. Trabajamos de forma horizontal con un único objetivo.
 
 * Un salario de entre 28.000 y 32.000€ brutos anuales en función del perfil.
 
