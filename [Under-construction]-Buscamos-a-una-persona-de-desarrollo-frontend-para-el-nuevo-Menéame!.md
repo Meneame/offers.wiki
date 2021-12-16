@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/ndhYGJxF0uQYW1qMWtGgOYDs8OABbtt79h3QqMX3b8ddT60CLDuzmyqzUrggauDkpEUgMHszjmIqjQfVl4vK=w3840-h1784-rw)
+![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/cabecera-meneame-offer.jpg)
 
 # Qué buscamos
 
@@ -41,7 +41,7 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 * Ganas de aprender administración de sistemas
 * Residencia en Santiago de Compostela o cerca (Valoramos la opción de 100% remoto, aunque estaría genial que te pudieras acercar de vez en cuando por nuestra oficina)
 
-![](https://lh6.googleusercontent.com/UUWr_R6bNI4SAiTOdQ_HT2K8ujls5GucWBK65EmrQ9Q6poAbqyKgvu25yMTYDu06K-Eb8zWWHSn4-t_o73HJ=w3840-h1784-rw)
+![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/meneame-pantallas-developer2.jpg)
 
 # Cómo lo harás
 
