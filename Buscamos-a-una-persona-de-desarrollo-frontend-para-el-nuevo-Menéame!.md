@@ -12,13 +12,13 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 # Qué ofrecemos
 
-* Carrera profesional: estamos abiertos a distintos perfiles, desde una persona de frontend que ya se haya enfrentado a ciertos retos hasta alguien con más experiencia. Es importante que esa persona quiera enfocar su carrera laboral hacia el desarrollo web, sin perder de vista la comunidad, el producto y todo lo que hay detrás de Menéame.
+* Carrera profesional: estamos abiertos a distintos perfiles, **desde una persona de frontend que ya se haya enfrentado a ciertos retos hasta alguien con más experiencia**. Es importante que esa persona quiera enfocar su carrera laboral hacia el desarrollo web, sin perder de vista la comunidad, el producto y todo lo que hay detrás de Menéame.
 
-* Flexibilidad de horarios, días libres y teletrabajo. Nos gusta el modelo híbrido, que combina de forma flexible trabajo presencial con teletrabajo, pero no es excluyente.
+* **Flexibilidad de horarios, días libres y teletrabajo**. Nos gusta el modelo híbrido, que combina de forma flexible trabajo presencial con teletrabajo, pero no es excluyente.
 
-* Tu opinión siempre será tenida en cuenta dentro del equipo. Trabajamos de forma horizontal con un único objetivo.
+* Tu opinión siempre será tenida en cuenta dentro del equipo. **Trabajamos de forma horizontal con un único objetivo**.
 
-* Un salario de entre 28.000 y 32.000€ brutos anuales en función del perfil.
+* Un salario de **entre 28.000 y 32.000€ brutos anuales** en función del perfil.
 
 
 # Qué buscamos
@@ -33,7 +33,7 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 
 ## Deseable
 
-* Experiencia con algún framework frontend(React, Angular, nextJs, ...)
+* Experiencia con algún framework frontend (React, Angular, nextJs, ...)
 * Conocimiento de backend y desarrollo de APIs
 * Experiencia en desarrollos con lenguaje PHP o frameworks PHP como symfony o laravel.
 * Experiencia en equipos de desarrollo de proyectos con alto tráfico
@@ -42,6 +42,7 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 * Residencia en Santiago de Compostela o cerca (Valoramos la opción de 100% remoto, aunque estaría genial que te pudieras acercar de vez en cuando por nuestra oficina)
 
 ![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/meneame-pantallas-developer2.jpg)
+
 
 # Cómo lo harás
 
