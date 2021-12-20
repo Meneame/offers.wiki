@@ -2,9 +2,11 @@
 
 # Qué buscamos
 
-[Menéame](https://lab.meneame.net/) quiere acelerar su transición a un nuevo diseño y a nuevas funcionalidades, para lo cual necesitamos a una persona de desarrollo frontend que venga con mucha motivación y que se vea capaz de construir un producto con millones de visitas al mes, el cual aspira a crecer mucho más.
+[Menéame](https://lab.meneame.net/) es más que un agregador de noticias con una comunidad en torno a las mismas, más que una de las webs con mayor influencia en España (la 13º!) y más que los muchos millones de visitas que recibe mensualmente.
 
-Esta oferta es para ti si tienes interés en desarrollar un nuevo frontend con las últimas tecnologías, si eres capaz de entender la plataforma actual y de tomar decisiones sobre qué tecnologías adoptar en todos los proyectos nuevos que se irán creando: APIs para medios de comunicación, app móvil, modificaciones del algoritmo de Menéame, mejorar el sistema de comunidades, personalización de contenidos, etc.
+Tras más de 15 años de experiencia, queremos que Menéame evolucione hacia un espacio de intercambio de noticias, contexto y opinión donde la diversidad, la especialización de contenido y las comunidades tengan mucho peso. Queremos acelerar la transición a un nuevo diseño y crear nuevas funcionalidades, para lo cual necesitamos a una **persona de desarrollo frontend que venga con mucha motivación y que se vea capaz de construir un producto con millones de visitas al mes**, el cual aspira a crecer mucho más.
+
+Esta oferta es para ti si tienes interés en desarrollar con las últimas tecnologías, si eres capaz de entender la plataforma actual y de tomar decisiones sobre qué tecnologías adoptar en todos los proyectos nuevos que se irán creando: APIs para medios de comunicación, app móvil, modificaciones del algoritmo de Menéame, mejorar el sistema de comunidades, personalización de contenidos, etc.
 
 
 También nos interesa que nuestro equipo sea el embajador de Menéame a través de la tecnología, acudiendo a congresos y eventos técnicos para poder explicar qué puede hacer Menéame de cara a los medios de comunicación y a los propios usuarios.
