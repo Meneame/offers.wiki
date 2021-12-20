@@ -1,8 +1,8 @@
-![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/cabecera-meneame-offer.jpg)
+![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/meneame-pantallas-developer2.jpg)
 
 # Qué buscamos
 
-Menéame quiere acelerar su transición a un nuevo diseño y a nuevas funcionalidades, para lo cual necesitamos a una persona de desarrollo frontend que venga con mucha motivación y que se vea capaz de construir un producto con millones de visitas al mes, el cual aspira a crecer mucho más.
+[Menéame](https://lab.meneame.net/) quiere acelerar su transición a un nuevo diseño y a nuevas funcionalidades, para lo cual necesitamos a una persona de desarrollo frontend que venga con mucha motivación y que se vea capaz de construir un producto con millones de visitas al mes, el cual aspira a crecer mucho más.
 
 Esta oferta es para ti si tienes interés en desarrollar un nuevo frontend con las últimas tecnologías, si eres capaz de entender la plataforma actual y de tomar decisiones sobre qué tecnologías adoptar en todos los proyectos nuevos que se irán creando: APIs para medios de comunicación, app móvil, modificaciones del algoritmo de Menéame, mejorar el sistema de comunidades, personalización de contenidos, etc.
 
@@ -41,9 +41,6 @@ También nos interesa que nuestro equipo sea el embajador de Menéame a través 
 * Ganas de aprender administración de sistemas
 * Residencia en Santiago de Compostela o cerca (Valoramos la opción de 100% remoto, aunque estaría genial que te pudieras acercar de vez en cuando por nuestra oficina)
 
-![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/meneame-pantallas-developer2.jpg)
-
-
 # Cómo lo harás
 
 Primero, con mucho buen rollo. En un ambiente en el que podrás asumir responsabilidades y aprender enfrentándote a retos técnicos atractivos. Podrás convertir esos retos de alto nivel en soluciones concretas para implementarlas. Por ejemplo, quieren modificar el algoritmo de la portada para que sea más representativo del total de votos, pero sin que se cuelen fake news.
@@ -60,6 +57,7 @@ A nivel técnico, la plataforma está montada en diversos servicios de Amazon W
 * La gran mayoría del tráfico se concentra en la portada de la web. Creemos que las comunidades tienen un potencial muy grande y hay que incentivar el uso de estas.
 * Actualmente estamos implementando una nueva versión completa de Menéame
 
+![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/cabecera-meneame-offer.jpg)
 
 # Con quién lo harás
 
