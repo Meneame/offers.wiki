@@ -1,4 +1,4 @@
-![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/meneame-pantallas-developer2.jpg)
+![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/twitch-directo-meneame-frontend.jpg)
 
 # Antes de nada
 ¿Qué te parece ver este [directo en Twitch](https://www.twitch.tv/videos/1414941849) que hicimos explicando Menéame, sus retos, cómo se trabaja y todo lo que harías en la parte técnica?
@@ -11,9 +11,9 @@ Tras más de 15 años de experiencia, queremos que Menéame evolucione hacia un 
 
 Esta oferta es para ti si tienes interés en desarrollar con las últimas tecnologías, si eres capaz de entender la plataforma actual y de tomar decisiones sobre qué tecnologías adoptar en todos los proyectos nuevos que se irán creando: APIs para medios de comunicación, app móvil, modificaciones del algoritmo de Menéame, mejorar el sistema de comunidades, personalización de contenidos, etc.
 
-
 También nos interesa que nuestro equipo sea el embajador de Menéame a través de la tecnología, acudiendo a congresos y eventos técnicos para poder explicar qué puede hacer Menéame de cara a los medios de comunicación y a los propios usuarios.
 
+![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/meneame-pantallas-developer2.jpg)
 
 # Qué ofrecemos
 
