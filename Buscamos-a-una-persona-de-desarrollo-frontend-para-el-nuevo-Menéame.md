@@ -1,5 +1,14 @@
 ![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/meneame-pantallas-developer2.jpg)
 
+# Antes de nada
+¿Qué te parece ver este directo en Twitch que hicimos explicando Menéame, sus retos, cómo se trabaja y todo lo que harías en la parte técnica?
+<iframe
+    src="https://player.twitch.tv/?video=v1414941849&parent=github.com&autoplay=false"
+    height="<height>"
+    width="<width>"
+    allowfullscreen="<allowfullscreen>">
+</iframe>
+
 # Qué buscamos
 
 [Menéame](https://lab.meneame.net/) es más que un agregador de noticias con una comunidad en torno a las mismas, más que una de las webs con mayor influencia en España (la 13º!) y más que los muchos millones de visitas que recibe mensualmente.
@@ -71,7 +80,6 @@ A nivel técnico, la plataforma está montada en diversos servicios de Amazon W
 * [Remo](https://www.linkedin.com/in/remodomingo/) (Responsable de comunidad). Fundador de iAsesoría, pero básicamente, el Señor Lobo. No podrás evitar que sea la persona de la que te acuerdes cuando tengas un problema en la vida que no sepas cómo resolver. En Menéame además de la parte legal se ocupa de establecer las reglas de participación online y de la interacción con la comunidad.
 * [Carlos Prieto](https://www.linkedin.com/in/carlosprietofdez/) (diseño). Carlos es el director de The Fish Studio ><///º>, un estudio de diseño en Nueva York y el auténtico cerebro del nuevo diseño de Menéame.
 * Equipo de moderadores y comunidad. Hablarás puntualmente con los admins y con la propia comunidad.
-
 
 
 ***
