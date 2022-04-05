@@ -1,5 +1,6 @@
 [![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/twitch-directo-meneame-frontend.jpg)](https://www.youtube.com/watch?v=5M7tffJXQX4)
 
+
 # Así es Menéame y así es como desarrollarás tu futuro trabajo
 ¿Qué te parece ver este [directo en Youtube](https://www.youtube.com/watch?v=5M7tffJXQX4) que hicimos explicando Menéame, sus retos, cómo se trabaja y todo lo que harías en la parte técnica?
 
