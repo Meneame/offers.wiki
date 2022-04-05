@@ -1,4 +1,4 @@
-[![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/twitch-directo-meneame-frontend.jpg)](https://www.youtube.com/watch?v=5M7tffJXQX4)
+[![](https://s3.eu-west-1.amazonaws.com/media.meneame.net/img/twitch-directo-meneame-frontend2.jpg)](https://www.youtube.com/watch?v=5M7tffJXQX4)
 
 
 # Así es Menéame y así es como desarrollarás tu futuro trabajo!
